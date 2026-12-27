@@ -42,6 +42,7 @@ Before AI, there was math: years of olympiad training at **IMPA**, 15+ gold meda
 | [**Daycare enrollment tracking**](https://github.com/ichirofsk/tela_acompanhamento) | Screen from the Claude Impact Lab winning project: queue position at each daycare | Member of the winning team |
 | **Members hub** | Mobile-first app for a community institute, with room booking that suggests the right room | Scope, design and development |
 | **Pactua** | Debt-negotiation agent with a decision engine and an audit layer | PO: business model and simulation lab |
+| [**BREU**](https://github.com/ichirofsk/BuildersDay-Energia) · [Video](https://youtu.be/DLdmcLX3wWo) | Agent that turns a power outage into evidence and a reimbursement claim for apartment buildings (Builders Day, 1565 × Taicor) | Product creation, development and team management |
 
 ### Tools
 
@@ -76,6 +77,7 @@ Antes da IA, veio a matemática: anos de formação olímpica no **IMPA**, mais 
 | [**Acompanhamento da matrícula**](https://github.com/ichirofsk/tela_acompanhamento) | Tela do projeto vencedor do Claude Impact Lab: posição na fila de cada creche | Membro do time vencedor |
 | **Hub de membros** | App mobile first para um instituto de comunidade, com reserva de salas que sugere a sala certa | Escopo, design e desenvolvimento |
 | **Pactua** | Agente de negociação de dívidas com motor de decisão e auditoria | PO: modelo de negócio e laboratório de simulação |
+| [**BREU**](https://github.com/ichirofsk/BuildersDay-Energia) · [Vídeo](https://youtu.be/DLdmcLX3wWo) | Agente que transforma a falta de luz em prova e em pedido de ressarcimento para condomínios (Builders Day, 1565 × Taicor) | Criação do produto, construção e gestão do time |
 
 ### Ferramentas
 
